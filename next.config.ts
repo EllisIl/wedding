@@ -1,10 +1,20 @@
+
 import type { NextConfig } from "next";
 
+const repoName = "wedding";
+const isProduction = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: isProduction ? `/${repoName}` : "",
+
+  images: {
+    unoptimized: true,
+  },
+
   cacheComponents: true,
   partialPrefetching: true,
-  basePath: '/wedding',
+
   turbopack: {
     rules: {
       "*.css": {

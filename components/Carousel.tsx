@@ -5,15 +5,19 @@ import Image from 'next/image'
 import { useState, useEffect } from 'react'
 import { m, AnimatePresence, LazyMotion, domAnimation } from 'framer-motion'
 
+const basePath = process.env.NODE_ENV === 'production'
+  ? '/wedding'
+  : ''
+
 const scenarios = [
   {
-    image: "/images/carousel/profile.jpg"
+    image: `${basePath}/images/carousel/profile.jpg`
   },
   {
-    image: "/images/carousel/meadow.jpg"
+    image: `${basePath}/images/carousel/meadow.jpg`
   },
   {
-    image: "/images/carousel/portrait.jpg"
+    image: `${basePath}/images/carousel/portrait.jpg`
   }
 ]
 
