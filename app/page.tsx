@@ -5,6 +5,10 @@ import Image from "next/image";
 import { Carousel } from "../components/Carousel";
 import Heading from "@/components/Heading";
 export default function Home() {
+  const basePath = process.env.NODE_ENV === 'production'
+  ? '/wedding'
+  : ''
+
   return (
     <div>
       <Head>
@@ -25,7 +29,7 @@ export default function Home() {
 
         <div>
           <Image
-            src={"/images/std.jpg"}
+            src={`${basePath}/images/std.jpg`}
             alt="Call to Action"
             width={1000}
             height={200}
