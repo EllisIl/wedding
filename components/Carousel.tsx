@@ -72,9 +72,6 @@ export function Carousel() {
               sizes="(max-width: 768px) 100vw, 80vw"
               className="object-cover"
             />
-
-            {/* Dark overlay */}
-            <div className="absolute inset-0 bg-black/20" />
           </m.div>
         </AnimatePresence>
 

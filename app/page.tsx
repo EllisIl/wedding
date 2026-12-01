@@ -19,16 +19,17 @@ export default function Home() {
         <Heading />
       </header>
       <main>
-        <div className="m-3">
+        <div className="">
           <Carousel />
         </div>
-        
+
         <div>
           <Image
             src={"/images/std.jpg"}
             alt="Call to Action"
-            width={3000}
+            width={1000}
             height={200}
+            className="w-full max-w-[1000px] h-auto p-4 m-auto"
           />
         </div>
       </main>
